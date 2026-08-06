@@ -1,440 +1,542 @@
 <!DOCTYPE html>
-
 <html lang="pt-br">
 
 <head>
-
     <meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="JL Ar Condicionado: instalação, manutenção, limpeza, higienização e recarga de gás em Brasília, Distrito Federal e Entorno.">
 
     <title>JL AR CONDICIONADO</title>
 
-<style>
-
-/* CONFIGURAÇÕES GERAIS */
-
-body{
-
-    background-color: black;
-
-    color: white;
-
-    margin: 0;
-
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-
-
-/* MENU SUPERIOR */
-
-header{
-
-    background-color: rgb(15,15,15);
-
-    padding: 25px;
-
-    text-align: center;
-}
-
-
-
-/* LINKS DO MENU */
-
-header a{
-
-    color: white;
-
-    text-decoration: none;
-
-    margin: 20px;
-
-    font-size: 22px;
-
-    font-weight: bold;
-}
-
-
-
-/* EFEITO MENU */
-
-header a:hover{
-
-    color: rgb(0, 255, 85);
-
-    transition: 0.5s;
-}
-
-
-
-/* ÁREA PRINCIPAL */
-
-.servicos{
-
-    display: flex;
-
-    justify-content: center;
-
-    align-items: flex-start;
-
-    gap: 60px;
-
-    padding: 50px;
-
-    flex-wrap: wrap;
-}
-
-
-
-/* LADO ESQUERDO */
-
-.lado-esquerdo{
-
-    text-align: center;
-
-    width: 550px;
-}
-
-
-
-/* IMAGEM PRINCIPAL */
-
-.imagem-principal{
-
-    width: 550px;
-
-    border-radius: 20px;
-}
-
-
-
-/* TEXTO EMBAIXO DA IMAGEM ESQUERDA */
-
-.texto-folder{
-
-    font-size: 26px;
-
-    line-height: 45px;
-
-    margin-top: 20px;
-}
-
-
-
-/* MEIO */
-
-.texto-servicos{
-
-    width: 500px;
-
-    text-align: center;
-}
-
-
-
-/* TITULO PRINCIPAL */
-
-.texto-servicos h1{
-
-    font-size: 65px;
-
-    margin-bottom: 10px;
-}
-
-
-
-/* SUBTITULO */
-
-.texto-servicos h2{
-
-    font-size: 50px;
-
-    color: rgb(0, 255, 85);
-
-    margin-bottom: 40px;
-}
-
-
-
-/* LISTA */
-
-.texto-servicos ul{
-
-    font-size: 24px;
-
-    line-height: 50px;
-
-    text-align: left;
-}
-
-
-
-/* TEXTO FINAL */
-
-.texto-central{
-
-    font-size: 28px;
-
-    line-height: 45px;
-
-    margin-top: 40px;
-}
-
-
-
-/* BOTÃO WHATSAPP */
-
-.whatsapp{
-
-    background-color: green;
-
-    color: white;
-
-    text-decoration: none;
-
-    padding: 18px 30px;
-
-    border-radius: 12px;
-
-    display: inline-block;
-
-    margin-top: 30px;
-
-    font-size: 22px;
-
-    font-weight: bold;
-}
-
-
-
-/* EFEITO BOTÃO */
-
-.whatsapp:hover{
-
-    background-color: rgb(1, 87, 1);
-
-    transition: 0.5s;
-}
-
-
-
-/* LADO DIREITO */
-
-.lado-direito{
-
-    width: 380px;
-
-    text-align: center;
-}
-
-
-
-/* IMAGEM MENOR */
-
-.agendamento{
-
-    width: 350px;
-
-    border-radius: 20px;
-}
-
-
-
-/* TEXTO DIREITA */
-
-.texto-direita{
-
-    font-size: 24px;
-
-    line-height: 45px;
-
-    margin-top: 30px;
-
-    text-align: left;
-}
-
-
-
-/* EFEITO IMAGENS */
-
-.imagem-principal:hover,
-.agendamento:hover{
-
-    transform: scale(1.03);
-
-    transition: 0.5s;
-}
-
-</style>
-
+    <style>
+        /* =========================
+           CONFIGURAÇÕES GERAIS
+        ========================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: black;
+            color: white;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+
+        /* =========================
+           MENU SUPERIOR
+        ========================== */
+
+        header {
+            background-color: rgb(15, 15, 15);
+            padding: 25px 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0, 255, 85, 0.15);
+        }
+
+        header nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        header a:hover {
+            color: rgb(0, 255, 85);
+        }
+
+
+        /* =========================
+           ÁREA PRINCIPAL
+        ========================== */
+
+        .servicos {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 50px;
+            padding: 50px 30px;
+            flex-wrap: wrap;
+            max-width: 1700px;
+            margin: 0 auto;
+        }
+
+
+        /* =========================
+           LADO ESQUERDO
+        ========================== */
+
+        .lado-esquerdo {
+            text-align: center;
+            width: 550px;
+            max-width: 100%;
+        }
+
+        .imagem-principal {
+            display: block;
+            width: 550px;
+            max-width: 100%;
+            margin: 0 auto;
+            border-radius: 20px;
+            transition: transform 0.4s ease;
+        }
+
+        .texto-folder {
+            font-size: 26px;
+            line-height: 1.7;
+            margin: 20px 0 0;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           ÁREA CENTRAL
+        ========================== */
+
+        .texto-servicos {
+            width: 500px;
+            max-width: 100%;
+            text-align: center;
+        }
+
+        .texto-servicos h1 {
+            font-size: 65px;
+            margin: 0 0 10px;
+        }
+
+        .texto-servicos h2 {
+            font-size: 50px;
+            color: rgb(0, 255, 85);
+            margin: 0 0 40px;
+        }
+
+        .texto-servicos ul {
+            max-width: 430px;
+            margin: 0 auto;
+            padding-left: 35px;
+            font-size: 24px;
+            line-height: 2;
+            text-align: left;
+        }
+
+        .texto-servicos li::marker {
+            color: rgb(0, 255, 85);
+        }
+
+        .texto-central {
+            font-size: 28px;
+            line-height: 1.6;
+            margin: 40px 0 0;
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           BOTÃO WHATSAPP
+        ========================== */
+
+        .whatsapp {
+            background-color: #128c35;
+            color: white;
+            text-decoration: none;
+            padding: 18px 30px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-top: 30px;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+            transition:
+                background-color 0.3s ease,
+                transform 0.3s ease;
+        }
+
+        .whatsapp:hover {
+            background-color: rgb(1, 87, 1);
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================
+           LADO DIREITO
+        ========================== */
+
+        .lado-direito {
+            width: 380px;
+            max-width: 100%;
+            text-align: center;
+        }
+
+        .agendamento {
+            display: block;
+            width: 350px;
+            max-width: 100%;
+            margin: 0 auto;
+            border-radius: 20px;
+            transition: transform 0.4s ease;
+        }
+
+        .texto-direita {
+            font-size: 24px;
+            line-height: 1.7;
+            margin: 30px 0 0;
+            text-align: left;
+        }
+
+        .imagem-principal:hover,
+        .agendamento:hover {
+            transform: scale(1.03);
+        }
+
+
+        /* =========================
+           BOTÃO FLUTUANTE
+        ========================== */
+
+        .whatsapp-flutuante {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            background-color: #25d366;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-size: 17px;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-flutuante:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* =========================
+           TABLETS E TELAS MENORES
+        ========================== */
+
+        @media (max-width: 1200px) {
+            .servicos {
+                gap: 35px;
+            }
+
+            .texto-servicos h1 {
+                font-size: 52px;
+            }
+
+            .texto-servicos h2 {
+                font-size: 42px;
+            }
+        }
+
+
+        /* =========================
+           VERSÃO MOBILE
+        ========================== */
+
+        @media (max-width: 768px) {
+            header {
+                padding: 12px 10px;
+                position: relative;
+            }
+
+            header nav {
+                gap: 5px;
+            }
+
+            header a {
+                display: block;
+                width: 100%;
+                padding: 12px;
+                font-size: 17px;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            }
+
+            header a:last-child {
+                border-bottom: none;
+            }
+
+            .servicos {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 45px;
+                padding: 25px 15px 100px;
+            }
+
+            .lado-esquerdo,
+            .texto-servicos,
+            .lado-direito {
+                width: 100%;
+                max-width: 520px;
+            }
+
+            .imagem-principal,
+            .agendamento {
+                width: 100%;
+                max-width: 100%;
+                border-radius: 14px;
+            }
+
+            .texto-folder {
+                font-size: 20px;
+                line-height: 1.5;
+                padding: 0 10px;
+            }
+
+            .texto-servicos h1 {
+                font-size: 36px;
+                line-height: 1.15;
+                margin-bottom: 15px;
+            }
+
+            .texto-servicos h2 {
+                font-size: 30px;
+                margin-bottom: 25px;
+            }
+
+            .texto-servicos ul {
+                width: 100%;
+                max-width: 400px;
+                padding-left: 30px;
+                padding-right: 10px;
+                font-size: 19px;
+                line-height: 1.8;
+            }
+
+            .texto-central {
+                font-size: 21px;
+                line-height: 1.5;
+                margin-top: 30px;
+                padding: 0 10px;
+            }
+
+            .texto-direita {
+                font-size: 18px;
+                line-height: 1.7;
+                text-align: justify;
+                padding: 0 5px;
+            }
+
+            .whatsapp {
+                display: block;
+                width: 100%;
+                max-width: 420px;
+                margin: 25px auto 0;
+                padding: 16px 12px;
+                font-size: 17px;
+            }
+
+            .whatsapp-flutuante {
+                left: 15px;
+                right: 15px;
+                bottom: 15px;
+                text-align: center;
+                padding: 14px 10px;
+                font-size: 16px;
+            }
+
+            .imagem-principal:hover,
+            .agendamento:hover {
+                transform: none;
+            }
+        }
+
+
+        /* =========================
+           CELULARES PEQUENOS
+        ========================== */
+
+        @media (max-width: 400px) {
+            .servicos {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+
+            .texto-servicos h1 {
+                font-size: 30px;
+            }
+
+            .texto-servicos h2 {
+                font-size: 26px;
+            }
+
+            .texto-servicos ul {
+                font-size: 17px;
+            }
+
+            .texto-direita {
+                font-size: 17px;
+            }
+
+            .whatsapp {
+                font-size: 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-
-
-<!-- MENU -->
-
-<header>
-
-    <a href="">SERVIÇOS</a>
-
-    <a href="">LOCALIZAÇÃO</a>
-
-    <a href="">CONTATO</a>
-
-</header>
-
-
-
-
-
-<!-- ÁREA PRINCIPAL -->
-
-<div class="servicos">
-
-
-
-
-
-    <!-- LADO ESQUERDO -->
-
-    <div class="lado-esquerdo">
-
-        <a href="https://wa.me/5561985500158?text=Olá JL AR CONDICIONADO,">
-
-            <img class="imagem-principal"
-            src="JL FOLDEN.jpeg" alt="">
-
-        </a>
-
-
-
-        <p class="texto-folder">
-
-            INSTALAÇÃO,
-            MANUTENÇÃO,
-            LIMPEZA E SOLUÇÕES
-
-        </p>
-
-    </div>
-
-
-
-
-
-    <!-- MEIO -->
-
-    <div class="texto-servicos">
-
-        <h1>JL AR CONDICIONADO</h1>
-
-        <h2>SERVIÇOS</h2>
-
-
-
-        <!-- LISTA -->
-
-        <ul>
-
-            <li>Instalação de ar condicionado</li>
-
-            <li>Manutenção preventiva</li>
-
-            <li>Manutenção corretiva</li>
-
-            <li>Limpeza completa</li>
-
-            <li>Higienização</li>
-
-            <li>Recarga de gás</li>
-
-            <li>Soluções técnicas</li>
-
-            <li>Atendimento residencial</li>
-
-            <li>Atendimento comercial</li>
-
-            <li>Atendimento empresarial</li>
-
-        </ul>
-
-
-
-        <!-- TEXTO CENTRAL -->
-
-        <p class="texto-central">
-
-            ATENDIMENTO RÁPIDO,
-            QUALIDADE E CONFIANÇA!
-
-        </p>
-
-
-
-        <!-- BOTÃO -->
-
-        <a class="whatsapp"
-        href="https://wa.me/5561985500158?text=Olá JL AR CONDICIONADO,">
-
-            SOLICITAR ORÇAMENTO PELO WHATSAPP
-
-        </a>
-
-    </div>
-
-
-
-
-
-    <!-- LADO DIREITO -->
-
-    <div class="lado-direito">
-
-        <a href="https://wa.me/5561985500158?text=Olá JL AR CONDICIONADO,">
-
-            <img class="agendamento"
-            src="agendamento.png" alt="">
-
-        </a>
-
-
-
-        <!-- TEXTO EXPLICATIVO -->
-
-        <p class="texto-direita">
-
-            Atendemos todo o Distrito Federal e entorno com serviços especializados em ar condicionado.
-
-            Realizamos instalação, manutenção, limpeza, higienização, recarga de gás e soluções técnicas em aparelhos de qualquer marca ou modelo.
-
-            Atendemos residências, comércios e empresas com rapidez, qualidade e responsabilidade.
-
-            Nosso compromisso é oferecer conforto, confiança e um atendimento eficiente para todos os clientes.
-
-        </p>
-
-
-
-        <!-- BOTÃO DIREITA -->
-
-        <a class="whatsapp"
-        href="https://wa.me/5561985500158?text=Olá JL AR CONDICIONADO,">
-
-            SOLICITAR ORÇAMENTO PELO WHATSAPP
-
-        </a>
-
-    </div>
-
-
-
-</div>
-
-
+    <!-- MENU -->
+    <header>
+        <nav aria-label="Menu principal">
+            <a href="#servicos">SERVIÇOS</a>
+            <a href="#localizacao">LOCALIZAÇÃO</a>
+            <a href="#contato">CONTATO</a>
+        </nav>
+    </header>
+
+
+    <!-- ÁREA PRINCIPAL -->
+    <main class="servicos" id="servicos">
+
+        <!-- LADO ESQUERDO -->
+        <section class="lado-esquerdo">
+
+            <a
+                href="https://wa.me/5561985500158?text=Olá%2C%20JL%20AR%20CONDICIONADO!%20Gostaria%20de%20solicitar%20um%20orçamento."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <img
+                    class="imagem-principal"
+                    src="JL FOLDER.jpeg"
+                    alt="Folder da JL Ar Condicionado"
+                >
+            </a>
+
+            <p class="texto-folder">
+                INSTALAÇÃO, MANUTENÇÃO,<br>
+                LIMPEZA E SOLUÇÕES
+            </p>
+
+        </section>
+
+
+        <!-- ÁREA CENTRAL -->
+        <section class="texto-servicos">
+
+            <h1>JL AR CONDICIONADO</h1>
+
+            <h2>SERVIÇOS</h2>
+
+            <ul>
+                <li>Instalação de ar-condicionado</li>
+                <li>Manutenção preventiva</li>
+                <li>Manutenção corretiva</li>
+                <li>Limpeza completa</li>
+                <li>Higienização</li>
+                <li>Recarga de gás</li>
+                <li>Soluções técnicas</li>
+                <li>Atendimento residencial</li>
+                <li>Atendimento comercial</li>
+                <li>Atendimento empresarial</li>
+            </ul>
+
+            <p class="texto-central">
+                ATENDIMENTO RÁPIDO,<br>
+                QUALIDADE E CONFIANÇA!
+            </p>
+
+            <a
+                class="whatsapp"
+                href="https://wa.me/5561985500158?text=Olá%2C%20JL%20AR%20CONDICIONADO!%20Gostaria%20de%20solicitar%20um%20orçamento."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                SOLICITAR ORÇAMENTO PELO WHATSAPP
+            </a>
+
+        </section>
+
+
+        <!-- LADO DIREITO -->
+        <section class="lado-direito" id="localizacao">
+
+            <a
+                href="https://wa.me/5561985500158?text=Olá%2C%20JL%20AR%20CONDICIONADO!%20Gostaria%20de%20agendar%20um%20serviço."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <img
+                    class="agendamento"
+                    src="agendamento.png"
+                    alt="Agendamento de serviços da JL Ar Condicionado"
+                >
+            </a>
+
+            <p class="texto-direita">
+                Atendemos todo o Distrito Federal e Entorno com serviços
+                especializados em ar-condicionado.
+                <br><br>
+                Realizamos instalação, manutenção, limpeza, higienização,
+                recarga de gás e soluções técnicas em aparelhos de diversas
+                marcas e modelos.
+                <br><br>
+                Atendemos residências, comércios e empresas com rapidez,
+                qualidade e responsabilidade.
+                <br><br>
+                Nosso compromisso é oferecer conforto, confiança e um
+                atendimento eficiente para todos os clientes.
+            </p>
+
+            <a
+                class="whatsapp"
+                id="contato"
+                href="https://wa.me/5561985500158?text=Olá%2C%20JL%20AR%20CONDICIONADO!%20Gostaria%20de%20solicitar%20um%20orçamento."
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                SOLICITAR ORÇAMENTO PELO WHATSAPP
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- BOTÃO FLUTUANTE -->
+    <a
+        class="whatsapp-flutuante"
+        href="https://wa.me/5561985500158?text=Boa%20tarde%2C%20JL%20AR%20CONDICIONADO.%20Digite%20a%20opção%20desejada%3A%0A%0A1%20-%20Agendar%20instalação%0A2%20-%20Manutenção%20ou%20limpeza%0A3%20-%20Orçamentos"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Falar com a JL Ar Condicionado pelo WhatsApp"
+    >
+        WhatsApp: (61) 98550-0158
+    </a>
 
 </body>
-
 </html>
